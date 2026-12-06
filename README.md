@@ -29,8 +29,6 @@ Software engineering undergraduate at the **University of Colombo School of Comp
 - 🎓 **Education:** Bachelor of Information Technology (BIT) Undergraduate at **UCSC** · **Diploma in IT (UCSC)** · **NVQ Level 4 Computer Hardware Technician**
 - 🤖 **AI-Agentic Workflow:** Experienced in orchestrating **GitHub Copilot** and **Google Antigravity** for rapid prototyping, modular refactoring, and test generation alongside manual architecture & security review
 - 🚀 **Current Focus:** Architecting multi-role full-stack web apps with role-based access control, 3NF SQL schemas, and automated scheduling rules
-- ⚙️ **Side Exploration:** Modular market-data and order-flow analytics in **C#**, REST API automation scripts in **Python**, and Linux tooling
-- 📍 **Location:** Sri Lanka
 
 ---
 
@@ -64,20 +62,8 @@ Software engineering undergraduate at the **University of Colombo School of Comp
 
 ---
 
-### 📌 Highlighted Projects
-
-- **[UCSC BIT MCQ Calculator](https://github.com/The-Disa1a/UCSC_BIT_MCQ_Cal)** — Web-based utility built with JavaScript to help UCSC BIT students calculate and track MCQ assessment scores quickly.
-- **Order-Flow Analytics Library (`C#`)** — Object-oriented analytics engine processing Market-By-Order (MBO) Level 3 data, Volume Profile shapes, VWAP bands, and Cumulative Volume Delta (CVD).
-- **Workflow & API Automation Suite (`Python`)** — Command-line automation scripts utilizing REST APIs (including the YouTube Data API) to audit, organize, and manage digital media assets.
-
----
-
 ### 📊 GitHub Activity
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=The-Disa1a&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=The-Disa1a&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="GitHub Contribution Graph" />
 </div>
